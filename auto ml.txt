@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn==1.2.2
+lazypredict==0.2.12
+joblib
+
+
+
+
